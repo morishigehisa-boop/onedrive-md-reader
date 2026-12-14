@@ -1,9 +1,9 @@
 /* OneDrive Markdown Reader - Service Worker (v3.8.0)
    アプリ本体とCDNのスクリプトを端末に保存し、通信なしでも起動できるようにする。
    Microsoft Graph / ログイン関連の通信は一切横取りしない。 */
-const CACHE = "mdreader-v3.8.1";
-const CDN_HOSTS = ["cdn.jsdelivr.net", "cdn.tailwindcss.com"];
-const STATIC = ["manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
+const CACHE = "mdreader-v3.8.2";
+const CDN_HOSTS = ["cdn.jsdelivr.net"];
+const STATIC = ["tailwind.css", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil((async () => {
